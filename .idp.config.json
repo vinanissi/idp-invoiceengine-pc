@@ -1,0 +1,11 @@
+{
+  "projectType": "PC_APP",
+  "version": "1.0.0",
+  "created": "2025-01-23",
+  "idpVersion": "3.23",
+  "metadata": {
+    "description": "PC Desktop Application",
+    "template": "_PC_APP_TEMPLATE"
+  },
+  "projectName": "IDP_InvoiceEngine_PC"
+}

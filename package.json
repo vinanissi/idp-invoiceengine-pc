@@ -1,0 +1,22 @@
+{
+  "name": "pc-app-template",
+  "version": "1.0.0",
+  "description": "PC Desktop Application managed by IDP",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "echo 'Build script - customize for your project'",
+    "dist": "electron-builder",
+    "test": "echo 'Test script - customize for your project'"
+  },
+  "keywords": ["electron", "desktop", "idp"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^latest"
+  },
+  "dependencies": {}
+}
+
+
+
